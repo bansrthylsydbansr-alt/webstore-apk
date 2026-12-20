@@ -1,18 +1,1 @@
-[
-  {
-    "id": "app_1797800765896",
-    "name": "دفتر",
-    "packageName": "ar.webarabi.myapp",
-    "version": "1.0.0",
-    "category": "apps",
-    "description": "تطبيق رايع تتطبيق يتكون من تتطبيق جميل للغاية",
-    "changelog": "تحسين التتططبيق",
-    "iconUrl": "",
-    "downloadUrl": "",
-    "sha256": "5dac3885b68c1985888e1a771c8b04d3a35ba977a96ff3cec7e918c07cca42da",
-    "apkName": "الثبات (4).apk",
-    "apkSize": 38334583,
-    "downloads": 0,
-    "createdAt": "2026-12-20T21:06:06.387Z"
-  }
-]
+[]
