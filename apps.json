@@ -1,5 +1,23 @@
 [
   {
+    "id": "app_1797876968134",
+    "name": "بس واة",
+    "packageName": "ar.webarabi.myapp",
+    "version": "1.0.0",
+    "category": "apps",
+    "description": "تحسين بس واة تمام وراك كل شي تجريبي",
+    "changelog": "تحسين بس واى خل كل شي تمام بس واة",
+    "iconUrl": "",
+    "downloadUrl": "",
+    "sha256": "5dac3885b68c1985888e1a771c8b04d3a35ba977a96ff3cec7e918c07cca42da",
+    "apkName": "الثبات (4).apk",
+    "apkSize": 38334583,
+    "pendingUpload": true,
+    "downloads": 0,
+    "createdAt": "2026-12-21T18:16:08.648Z",
+    "approvedAt": "2026-12-21T18:17:02.111Z"
+  },
+  {
     "id": "app_1797801085652",
     "name": "دفتر",
     "packageName": "ar.webarabi.myapp",
