@@ -14,5 +14,22 @@
     "apkSize": 38334583,
     "downloads": 0,
     "createdAt": "2026-12-21T17:08:56.534Z"
+  },
+  {
+    "id": "app_1797877703369",
+    "name": "صح",
+    "packageName": "ar.webarabi.myapp",
+    "version": "1.0.0",
+    "category": "apps",
+    "description": "نعم كل شي واضح ومفهوم ياحبي",
+    "changelog": "نعم كل شي واضح ومفهوم ياحبي",
+    "iconUrl": "",
+    "downloadUrl": "https://github.com/bansrthylsydbansr-alt/webstore-apk/releases/download/apks-pool/________4_.apk",
+    "sha256": "5dac3885b68c1985888e1a771c8b04d3a35ba977a96ff3cec7e918c07cca42da",
+    "apkName": "الثبات (4).apk",
+    "apkSize": 38334583,
+    "pendingUpload": false,
+    "downloads": 0,
+    "createdAt": "2026-12-21T18:28:23.776Z"
   }
 ]
