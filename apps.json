@@ -1,5 +1,23 @@
 [
   {
+    "id": "app_1797884894160",
+    "name": "دفتر تعليم",
+    "packageName": "ar.aimini",
+    "version": "1.0.0",
+    "category": "apps",
+    "description": "تتطبيق جميل لمعرفة نقاط النقص",
+    "changelog": "نعم تتطبيق أحترافي",
+    "iconUrl": "",
+    "downloadUrl": "",
+    "sha256": "5dac3885b68c1985888e1a771c8b04d3a35ba977a96ff3cec7e918c07cca42da",
+    "apkName": "الثبات (4).apk",
+    "apkSize": 38334583,
+    "pendingUpload": true,
+    "downloads": 0,
+    "createdAt": "2026-12-21T20:28:14.672Z",
+    "approvedAt": "2026-12-21T20:28:38.743Z"
+  },
+  {
     "id": "app_1797879475357",
     "name": "صح",
     "packageName": "ar.webarabitin.myapp",
