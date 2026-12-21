@@ -48,5 +48,22 @@
     "pendingUpload": false,
     "downloads": 0,
     "createdAt": "2026-12-21T18:48:10.972Z"
+  },
+  {
+    "id": "app_1797890080719",
+    "name": "نجح",
+    "packageName": "ar.aimini",
+    "version": "1.0.0",
+    "category": "apps",
+    "description": "نعم نجحت الفكرة كل شي تمام",
+    "changelog": "نعم كل شي تمام ويعمل بسلاسة تامة",
+    "iconUrl": "",
+    "downloadUrl": "",
+    "sha256": "5dac3885b68c1985888e1a771c8b04d3a35ba977a96ff3cec7e918c07cca42da",
+    "apkName": "________4_ (2).apk",
+    "apkSize": 38334583,
+    "pendingUpload": true,
+    "downloads": 0,
+    "createdAt": "2026-12-21T21:54:41.235Z"
   }
 ]
