@@ -71,27 +71,5 @@
     "downloads": 0,
     "createdAt": "2026-12-22T19:03:38.176Z",
     "approvedAt": "2026-12-22T19:03:48.223Z"
-  },
-  {
-    "id": "app_1797965389129_hvdy",
-    "submissionId": "app_1797965389129_hvdy",
-    "releaseTag": "apks-pool",
-    "name": "باور",
-    "packageName": "ar.aiminines",
-    "version": "1.0.0",
-    "category": "apps",
-    "description": "تتطبيق خرافي بو مميزات جميلة",
-    "changelog": "نعم تتطبيق مونتاج يحتوي على نفق لا تحتوي على",
-    "iconUrl": "",
-    "downloadUrl": "https://github.com/bansrthylsydbansr-alt/webstore-apk/releases/download/apks-pool/app_1797965389129_hvdy.apk",
-    "sha256": "011000da4fe1d996807214519fcab96ae595c29b967c280e28ea7e5b3e39c965",
-    "apkName": "app_1797959417401_6ldw.apk",
-    "apkSize": 15780240,
-    "pendingUpload": false,
-    "downloads": 1,
-    "createdAt": "2026-12-22T18:49:54.955Z",
-    "approvedAt": "2026-12-22T18:50:08.930Z",
-    "ratingAvg": 1,
-    "ratingCount": 2
   }
 ]
