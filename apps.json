@@ -126,24 +126,6 @@
     "approvedAt": "2026-12-21T21:55:02.076Z"
   },
   {
-    "id": "app_1797888110555",
-    "name": "عقيل",
-    "packageName": "ar.aimini",
-    "version": "1.0.0",
-    "category": "apps",
-    "description": "نعم تتطبيق عقيل تتطبيق يمتلك خبرة واسعة",
-    "changelog": "نعم كل شي في يوم واحد",
-    "iconUrl": "",
-    "downloadUrl": "https://github.com/bansrthylsydbansr-alt/webstore-apk/releases/download/apks-pool/________4_.apk",
-    "sha256": "5dac3885b68c1985888e1a771c8b04d3a35ba977a96ff3cec7e918c07cca42da",
-    "apkName": "________4_ (1).apk",
-    "apkSize": 38334583,
-    "pendingUpload": false,
-    "downloads": 2,
-    "createdAt": "2026-12-21T21:21:51.048Z",
-    "approvedAt": "2026-12-21T21:22:19.211Z"
-  },
-  {
     "id": "app_1797884894160",
     "name": "دفتر تعليم",
     "packageName": "ar.aimini",
