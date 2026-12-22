@@ -1,5 +1,34 @@
 [
   {
+    "id": "app_1797968620034_t49m",
+    "submissionId": "app_1797968620034_t49m",
+    "releaseTag": "apks-pool",
+    "name": "شف",
+    "packageName": "ar.webarabi.myapp",
+    "version": "1.0.0",
+    "category": "apps",
+    "description": "نعم تتطبيق شف تتطبيق يعرف بالمصداقية في كل مكان",
+    "changelog": "نعم تحسن الاداء وكل شي معروغ",
+    "iconUrl": "https://github.com/bansrthylsydbansr-alt/webstore-apk/releases/download/apks-pool/app_1797968620034_t49m_icon.jpg",
+    "screenshots": [
+      "https://github.com/bansrthylsydbansr-alt/webstore-apk/releases/download/apks-pool/app_1797968620034_t49m_shot_1.png",
+      "https://github.com/bansrthylsydbansr-alt/webstore-apk/releases/download/apks-pool/app_1797968620034_t49m_shot_2.png",
+      "https://github.com/bansrthylsydbansr-alt/webstore-apk/releases/download/apks-pool/app_1797968620034_t49m_shot_3.png",
+      "https://github.com/bansrthylsydbansr-alt/webstore-apk/releases/download/apks-pool/app_1797968620034_t49m_shot_4.png",
+      "https://github.com/bansrthylsydbansr-alt/webstore-apk/releases/download/apks-pool/app_1797968620034_t49m_shot_5.png"
+    ],
+    "hasAds": true,
+    "hasIAP": false,
+    "downloadUrl": "https://github.com/bansrthylsydbansr-alt/webstore-apk/releases/download/apks-pool/app_1797968620034_t49m.apk",
+    "sha256": "011000da4fe1d996807214519fcab96ae595c29b967c280e28ea7e5b3e39c965",
+    "apkName": "uptodown-com.amelosinteractive.snake (1).apk",
+    "apkSize": 15780240,
+    "pendingUpload": false,
+    "downloads": 0,
+    "createdAt": "2026-12-22T19:43:57.538Z",
+    "approvedAt": "2026-12-22T19:44:08.281Z"
+  },
+  {
     "id": "app_1797967357085_xg03",
     "submissionId": "app_1797967357085_xg03",
     "releaseTag": "apks-pool",
