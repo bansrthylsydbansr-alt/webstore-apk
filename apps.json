@@ -1,36 +1,5 @@
 [
   {
-    "id": "app_1797972758071_prxo",
-    "submissionId": "app_1797972758071_prxo",
-    "releaseTag": "apks-pool",
-    "name": "ووو",
-    "packageName": "ar.aiminines",
-    "version": "1.0.0",
-    "category": "apps",
-    "description": "نعم كل شي يكون من تصميمك لكي تنجح فتاة",
-    "changelog": "تحسينات عامة وإصلاح أخطاء.",
-    "iconUrl": "https://github.com/bansrthylsydbansr-alt/webstore-apk/releases/download/apks-pool/app_1797972758071_prxo_icon.jpg",
-    "screenshots": [
-      "https://github.com/bansrthylsydbansr-alt/webstore-apk/releases/download/apks-pool/app_1797972758071_prxo_shot_1.jpg",
-      "https://github.com/bansrthylsydbansr-alt/webstore-apk/releases/download/apks-pool/app_1797972758071_prxo_shot_2.jpg",
-      "https://github.com/bansrthylsydbansr-alt/webstore-apk/releases/download/apks-pool/app_1797972758071_prxo_shot_3.jpg",
-      "https://github.com/bansrthylsydbansr-alt/webstore-apk/releases/download/apks-pool/app_1797972758071_prxo_shot_4.jpg",
-      "https://github.com/bansrthylsydbansr-alt/webstore-apk/releases/download/apks-pool/app_1797972758071_prxo_shot_5.jpg"
-    ],
-    "hasAds": true,
-    "hasIAP": false,
-    "downloadUrl": "https://github.com/bansrthylsydbansr-alt/webstore-apk/releases/download/apks-pool/app_1797972758071_prxo.apk",
-    "sha256": "011000da4fe1d996807214519fcab96ae595c29b967c280e28ea7e5b3e39c965",
-    "apkName": "app_1797967357085_xg03.apk",
-    "apkSize": 15780240,
-    "pendingUpload": false,
-    "downloads": 0,
-    "ratingAvg": 0,
-    "ratingCount": 0,
-    "createdAt": "2026-12-22T20:52:52.380Z",
-    "approvedAt": "2026-12-22T20:53:32.916Z"
-  },
-  {
     "id": "app_1797966211473_b59y",
     "submissionId": "app_1797966211473_b59y",
     "releaseTag": "apks-pool",
