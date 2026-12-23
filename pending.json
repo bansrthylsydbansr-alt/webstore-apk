@@ -48,29 +48,5 @@
     "pendingUpload": false,
     "downloads": 0,
     "createdAt": "2026-12-21T18:48:10.972Z"
-  },
-  {
-    "id": "app_1798044865960_xnx1",
-    "submissionId": "app_1798044865960_xnx1",
-    "releaseTag": "apks-pool",
-    "name": "تتطبيق تعلم القران",
-    "packageName": "com.lasertag.lightwars",
-    "version": "1.0.0",
-    "category": "apps",
-    "description": "نعم تتطبيق تعلم القران",
-    "changelog": "تحسينات عامة وإصلاح أخطاء.",
-    "iconUrl": "",
-    "screenshots": [],
-    "hasAds": true,
-    "hasIAP": false,
-    "downloadUrl": "https://github.com/bansrthylsydbansr-alt/webstore-apk/releases/download/apks-pool/app_1798044865960_xnx1.apk",
-    "sha256": "011000da4fe1d996807214519fcab96ae595c29b967c280e28ea7e5b3e39c965",
-    "apkName": "uptodown-com.amelosinteractive.snake.apk",
-    "apkSize": 15780240,
-    "pendingUpload": false,
-    "downloads": 0,
-    "ratingAvg": 0,
-    "ratingCount": 0,
-    "createdAt": "2026-12-23T16:54:35.256Z"
   }
 ]
