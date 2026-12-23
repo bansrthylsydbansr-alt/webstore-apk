@@ -48,5 +48,29 @@
     "pendingUpload": false,
     "downloads": 0,
     "createdAt": "2026-12-21T18:48:10.972Z"
+  },
+  {
+    "id": "app_1798020654343_k9md",
+    "submissionId": "app_1798020654343_k9md",
+    "releaseTag": "apks-pool",
+    "name": "جم",
+    "packageName": "ar.webarabitin.myapp",
+    "version": "1.1.0",
+    "category": "apps",
+    "description": "تم تحديد التتطبيق بكل سهولة",
+    "changelog": "تم تحديد التتطبيق بكل سهولة",
+    "iconUrl": "",
+    "screenshots": [],
+    "hasAds": true,
+    "hasIAP": true,
+    "downloadUrl": "https://github.com/bansrthylsydbansr-alt/webstore-apk/releases/download/apks-pool/app_1798020654343_k9md.apk",
+    "sha256": "011000da4fe1d996807214519fcab96ae595c29b967c280e28ea7e5b3e39c965",
+    "apkName": "uptodown-com.amelosinteractive.snake (1).apk",
+    "apkSize": 15780240,
+    "pendingUpload": false,
+    "downloads": 0,
+    "ratingAvg": 0,
+    "ratingCount": 0,
+    "createdAt": "2026-12-23T10:11:00.167Z"
   }
 ]
