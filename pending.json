@@ -48,35 +48,5 @@
     "pendingUpload": false,
     "downloads": 0,
     "createdAt": "2026-12-21T18:48:10.972Z"
-  },
-  {
-    "id": "app_1798014151325_zfq5",
-    "submissionId": "app_1798014151325_zfq5",
-    "releaseTag": "apks-pool",
-    "name": "علم الحيونات",
-    "packageName": "ar.aiminines",
-    "version": "1.0.0",
-    "category": "apps",
-    "description": "تطبيق عالم الحيوانات 🦁🐘\r\nاكتشف عالم الحيوانات المذهل من خلال تطبيق تعليمي وترفيهي يعرّفك على مختلف أنواع الحيوانات حول العالم، من الحيوانات البرية والبحرية إلى الطيور والزواحف.\r\nتعرّف على أسماء الحيوانات، وأشكالها، وبيئاتها الطبيعية، وغذائها، وحقائق ومعلومات شيّقة عنها.\r\nمميزات التطبيق:\r\n🦁 معلومات متنوعة عن الحيوانات.\r\n🐘 صور وأسماء الحيوانات.\r\n🐬 اكتشاف الحيوانات البحرية.\r\n🦅 التعرف على أنواع الطيور.\r\n🐍 معلومات عن الزواحف والحشرات.\r\n📚 محتوى تعليمي مناسب للأطفال والكبار.\r\nعالم الحيوانات، اكتشف وتعلّم واستمتع! 🌍",
-    "changelog": "تحسينات عامة وإصلاح أخطاء.",
-    "iconUrl": "https://github.com/bansrthylsydbansr-alt/webstore-apk/releases/download/apks-pool/app_1798014151325_zfq5_icon.jpg",
-    "screenshots": [
-      "https://github.com/bansrthylsydbansr-alt/webstore-apk/releases/download/apks-pool/app_1798014151325_zfq5_shot_1.jpg",
-      "https://github.com/bansrthylsydbansr-alt/webstore-apk/releases/download/apks-pool/app_1798014151325_zfq5_shot_2.jpg",
-      "https://github.com/bansrthylsydbansr-alt/webstore-apk/releases/download/apks-pool/app_1798014151325_zfq5_shot_3.jpg",
-      "https://github.com/bansrthylsydbansr-alt/webstore-apk/releases/download/apks-pool/app_1798014151325_zfq5_shot_4.jpg",
-      "https://github.com/bansrthylsydbansr-alt/webstore-apk/releases/download/apks-pool/app_1798014151325_zfq5_shot_5.jpg"
-    ],
-    "hasAds": true,
-    "hasIAP": true,
-    "downloadUrl": "https://github.com/bansrthylsydbansr-alt/webstore-apk/releases/download/apks-pool/app_1798014151325_zfq5.apk",
-    "sha256": "011000da4fe1d996807214519fcab96ae595c29b967c280e28ea7e5b3e39c965",
-    "apkName": "uptodown-com.amelosinteractive.snake.apk",
-    "apkSize": 15780240,
-    "pendingUpload": false,
-    "downloads": 0,
-    "ratingAvg": 0,
-    "ratingCount": 0,
-    "createdAt": "2026-12-23T08:22:48.383Z"
   }
 ]
