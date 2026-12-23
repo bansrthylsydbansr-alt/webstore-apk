@@ -1,1 +1,32 @@
-[]
+[
+  {
+    "id": "app_1798045708584_4bgi",
+    "submissionId": "app_1798045708584_4bgi",
+    "releaseTag": "apks-pool",
+    "name": "نم",
+    "packageName": "com.lasertag.lightwars",
+    "version": "1.0.0",
+    "category": "apps",
+    "description": "نعم نم في بيتكم كل يوم",
+    "changelog": "تحسينات عامة وإصلاح أخطاء.",
+    "iconUrl": "https://github.com/bansrthylsydbansr-alt/webstore-apk/releases/download/apks-pool/app_1798045708584_4bgi_icon.jpg",
+    "screenshots": [
+      "https://github.com/bansrthylsydbansr-alt/webstore-apk/releases/download/apks-pool/app_1798045708584_4bgi_shot_1.png",
+      "https://github.com/bansrthylsydbansr-alt/webstore-apk/releases/download/apks-pool/app_1798045708584_4bgi_shot_2.png",
+      "https://github.com/bansrthylsydbansr-alt/webstore-apk/releases/download/apks-pool/app_1798045708584_4bgi_shot_3.jpg",
+      "https://github.com/bansrthylsydbansr-alt/webstore-apk/releases/download/apks-pool/app_1798045708584_4bgi_shot_4.png"
+    ],
+    "hasAds": true,
+    "hasIAP": false,
+    "downloadUrl": "https://github.com/bansrthylsydbansr-alt/webstore-apk/releases/download/apks-pool/app_1798045708584_4bgi.apk",
+    "sha256": "c9c87bc17103ac99a5dfb2f34c7a27d15658dd430168dfc92da4585e13c9f1a7",
+    "apkName": "APKPure_1.01.5806_apkpure.com.apk",
+    "apkSize": 6062185,
+    "pendingUpload": false,
+    "downloads": 0,
+    "ratingAvg": 0,
+    "ratingCount": 0,
+    "createdAt": "2026-12-23T17:08:44.192Z",
+    "approvedAt": "2026-12-23T17:09:29.803Z"
+  }
+]
