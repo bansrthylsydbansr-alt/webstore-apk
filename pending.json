@@ -48,5 +48,33 @@
     "pendingUpload": false,
     "downloads": 0,
     "createdAt": "2026-12-21T18:48:10.972Z"
+  },
+  {
+    "id": "app_1798200305227_4pqw",
+    "submissionId": "app_1798200305227_4pqw",
+    "releaseTag": "apks-pool",
+    "name": "برمجه اكواد",
+    "packageName": "com.Abdullah",
+    "version": "1.0.0",
+    "category": "tools",
+    "description": "مبرمج اكواد يحرر اكوادHTML",
+    "changelog": "تحسينات عامة وإصلاح أخطاء.",
+    "iconUrl": "https://github.com/bansrthylsydbansr-alt/webstore-apk/releases/download/apks-pool/app_1798200305227_4pqw_icon.jpg",
+    "screenshots": [
+      "https://github.com/bansrthylsydbansr-alt/webstore-apk/releases/download/apks-pool/app_1798200305227_4pqw_shot_1.jpg",
+      "https://github.com/bansrthylsydbansr-alt/webstore-apk/releases/download/apks-pool/app_1798200305227_4pqw_shot_2.jpg",
+      "https://github.com/bansrthylsydbansr-alt/webstore-apk/releases/download/apks-pool/app_1798200305227_4pqw_shot_3.jpg"
+    ],
+    "hasAds": true,
+    "hasIAP": false,
+    "downloadUrl": "https://github.com/bansrthylsydbansr-alt/webstore-apk/releases/download/apks-pool/app_1798200305227_4pqw.apk",
+    "sha256": "f871efecc6db7a445ea4431b818d7a9162172a47b4103a9d2138aea02367cd8f",
+    "apkName": "app4017695-gvfsj9.apk",
+    "apkSize": 39016334,
+    "pendingUpload": false,
+    "downloads": 0,
+    "ratingAvg": 0,
+    "ratingCount": 0,
+    "createdAt": "2026-12-25T12:05:18.293Z"
   }
 ]
