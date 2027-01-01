@@ -48,5 +48,35 @@
     "pendingUpload": false,
     "downloads": 0,
     "createdAt": "2026-12-21T18:48:10.972Z"
+  },
+  {
+    "id": "app_1798787060875_l7ib",
+    "submissionId": "app_1798787060875_l7ib",
+    "releaseTag": "apks-pool",
+    "name": "بانزين خانة العراق",
+    "packageName": "com.benzinkhana.diyala",
+    "version": "3.0.0",
+    "category": "apps",
+    "description": "⛽ تطبيق بنزين خانة - العراق 🇮🇶\r\nتابع محطات الوقود المفتوحة ونسبة الازدحام وتوفر البنزين والكاز والغاز لحظة بلحظة بكل المحافظات 🚗📍\r\n✅ مجاني للمواطن بدون تسجيل | للتواصل وتفعيل المحطات: 07815679642",
+    "changelog": "تحسينات عامة وإصلاح أخطاء.",
+    "iconUrl": "https://github.com/bansrthylsydbansr-alt/webstore-apk/releases/download/apks-pool/app_1798787060875_l7ib_icon.png",
+    "screenshots": [
+      "https://github.com/bansrthylsydbansr-alt/webstore-apk/releases/download/apks-pool/app_1798787060875_l7ib_shot_1.jpg",
+      "https://github.com/bansrthylsydbansr-alt/webstore-apk/releases/download/apks-pool/app_1798787060875_l7ib_shot_2.jpg",
+      "https://github.com/bansrthylsydbansr-alt/webstore-apk/releases/download/apks-pool/app_1798787060875_l7ib_shot_3.jpg",
+      "https://github.com/bansrthylsydbansr-alt/webstore-apk/releases/download/apks-pool/app_1798787060875_l7ib_shot_4.jpg",
+      "https://github.com/bansrthylsydbansr-alt/webstore-apk/releases/download/apks-pool/app_1798787060875_l7ib_shot_5.jpg"
+    ],
+    "hasAds": false,
+    "hasIAP": false,
+    "downloadUrl": "https://github.com/bansrthylsydbansr-alt/webstore-apk/releases/download/apks-pool/app_1798787060875_l7ib.apk",
+    "sha256": "24dd728219051efd48e7f005ed2ecd858448baab9345321cbabe71dbc4437cef",
+    "apkName": "BenzinKhana_Iraq_User_v3.0.0.apk",
+    "apkSize": 28663268,
+    "pendingUpload": false,
+    "downloads": 0,
+    "ratingAvg": 0,
+    "ratingCount": 0,
+    "createdAt": "2027-01-01T07:04:35.403Z"
   }
 ]
