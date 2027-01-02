@@ -1,5 +1,35 @@
 [
   {
+    "id": "app_1798896497922_z97a",
+    "submissionId": "app_1798896497922_z97a",
+    "releaseTag": "apks-pool",
+    "name": "مدونة web arbi",
+    "packageName": "com.webabi.app",
+    "version": "1.0.0",
+    "category": "apps",
+    "description": "تطبيق ويب عربي هو منصتك لاكتشاف عالم التقنية والإنترنت، حيث نقدم لك مقالات وشروحات تعليمية متنوعة حول الذكاء الاصطناعي، والربح من الإنترنت، والمنتجات الرقمية، والتسويق بالعمولة، والتجارة الإلكترونية، وأحدث الأدوات والمنصات الرقمية.\r\nنسعى إلى تقديم محتوى عربي مفيد ومبسط، يجمع بين المعرفة والتطبيق العملي، ويساعدك على تعلم مهارات جديدة والاستفادة من الفرص المتاحة في العالم الرقمي.\r\nويب عربي.. تعلّم، اكتشف، وابدأ رحلتك في العالم الرقمي! 🚀",
+    "changelog": "تحسينات عامة وإصلاح أخطاء.",
+    "iconUrl": "https://github.com/bansrthylsydbansr-alt/webstore-apk/releases/download/apks-pool/app_1798896497922_z97a_icon.jpg",
+    "screenshots": [
+      "https://github.com/bansrthylsydbansr-alt/webstore-apk/releases/download/apks-pool/app_1798896497922_z97a_shot_1.png",
+      "https://github.com/bansrthylsydbansr-alt/webstore-apk/releases/download/apks-pool/app_1798896497922_z97a_shot_2.png",
+      "https://github.com/bansrthylsydbansr-alt/webstore-apk/releases/download/apks-pool/app_1798896497922_z97a_shot_3.png",
+      "https://github.com/bansrthylsydbansr-alt/webstore-apk/releases/download/apks-pool/app_1798896497922_z97a_shot_4.png"
+    ],
+    "hasAds": true,
+    "hasIAP": false,
+    "downloadUrl": "https://github.com/bansrthylsydbansr-alt/webstore-apk/releases/download/apks-pool/app_1798896497922_z97a.apk",
+    "sha256": "47a17fb899a4d640a331b5c90e04d288056b3d7bbdc7564b4b598d40ec88d5e4",
+    "apkName": "app4284639-6n7v3i (1).apk",
+    "apkSize": 38492547,
+    "pendingUpload": false,
+    "downloads": 0,
+    "ratingAvg": 0,
+    "ratingCount": 0,
+    "createdAt": "2027-01-02T13:28:55.599Z",
+    "approvedAt": "2027-01-02T13:29:36.905Z"
+  },
+  {
     "id": "app_1798787060875_l7ib",
     "submissionId": "app_1798787060875_l7ib",
     "releaseTag": "apks-pool",
